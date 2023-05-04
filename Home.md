@@ -1,3 +1,4 @@
+# Welcome to the wiki of team 6 !
 ## TEAM INFORMATION
 |S.No.|Name|Roll No.|Mail ID|
 |-----|----|--------|-------|
